@@ -58,8 +58,10 @@ The alarm sounds for **3 seconds** in this example. The 25-second timer sets the
 
 <p align="center">
   <a href="https://github.com/Dharaniteja19?tab=repositories"><img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dharaniteja19&theme=github_dark" alt="GitHub stats" /></a>
-  <a href="https://github.com/Dharaniteja19#year-list-container"><img width="58%" src="https://streak-stats.demolab.com?user=Dharaniteja19&theme=github-dark-blue&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="Contribution streak" /></a>
+  <a href="https://github.com/Dharaniteja19#js-contribution-activity-description"><img width="58%" src="https://streak-stats.demolab.com?user=Dharaniteja19&theme=github-dark-blue&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="Contribution streak" /></a>
 </p>
+
+<p align="center"><a href="https://github.com/Dharaniteja19#js-contribution-activity-description">View contribution history on GitHub ↗</a></p>
 
 ---
 
