@@ -1,5 +1,5 @@
 <p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D274A,55:155E75,100:14B8A6&height=185&section=header&text=M.Dharani%20Teja&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="M.Dharani Teja" /></p>
-<p align="center"><strong>Digital design &nbsp; · &nbsp; FPGA implementation &nbsp; · &nbsp; Embedded systems</strong><br>Electronics &amp; Communication Engineering at IIITDM Kurnool</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2600&pause=1700&color=0DAB9E&center=true&vCenter=true&repeat=true&width=550&height=48&lines=Digital+design+in+Verilog;FPGA+implementation+on+ZedBoard;ASIC+design+from+RTL+to+GDSII;Embedded+systems+and+PCB+design" width="550" alt="Digital design, FPGA implementation, ASIC design and embedded systems" /><br>Electronics &amp; Communication Engineering at IIITDM Kurnool</p>
 <p align="center"><a href="#design-flow">Design flow</a> &nbsp; / &nbsp; <a href="#monkey-guard">Featured project</a> &nbsp; / &nbsp; <a href="https://github.com/Dharaniteja19?tab=repositories">All repositories ↗</a></p>
 
 I write Verilog, inspect waveforms and test circuits on a ZedBoard. One question I like to explore is where to put a pipeline register to shorten a critical path, and what that extra cycle costs in latency.
