@@ -1,24 +1,57 @@
-# Dharani Teja
+<h1 align="center">Dharani Teja</h1>
+<p align="center"><strong>Digital design &nbsp; · &nbsp; FPGA implementation &nbsp; · &nbsp; Embedded systems</strong><br>Electronics &amp; Communication Engineering at IIITDM Kurnool</p>
+<p align="center"><a href="#design-flow">Design flow</a> &nbsp; / &nbsp; <a href="#monkey-guard">Featured project</a> &nbsp; / &nbsp; <a href="https://github.com/Dharaniteja19?tab=repositories">All repositories ↗</a></p>
 
-**Electronics & Communication Engineering · IIITDM Kurnool**
+I write Verilog, inspect waveforms and test circuits on a ZedBoard. One question I like to explore is where to put a pipeline register to shorten a critical path, and what that extra cycle costs in latency.
 
-I design digital circuits in Verilog and test them on FPGA boards. I’m especially interested in how design choices affect timing and area as a circuit moves from RTL to physical layout.
+## Design flow
 
-## Featured project
+<details>
+<summary><strong>01 &nbsp; RTL and verification</strong> &nbsp; · &nbsp; Verilog, Icarus Verilog, GTKWave</summary>
 
-### [Monkey Guard](https://github.com/Dharaniteja19/Monkey-Guard) · Embedded vision
+I start with a testbench and compare expected outputs with the waveform. For a pipelined design, I check which clock edge produces the first valid result and whether the data stays aligned with its valid signal.
 
-How do you keep a camera from sounding an alarm every time it catches a brief movement? Monkey Guard uses a Raspberry Pi 4 and YOLOv5 to track monkey detections across frames. It waits for five seconds of continuous detection before sounding an alert.
+</details>
+<details>
+<summary><strong>02 &nbsp; FPGA implementation</strong> &nbsp; · &nbsp; Vivado, ZedBoard, Zynq-7000</summary>
 
-[Explore the hardware](https://github.com/Dharaniteja19/Monkey-Guard#system-architecture) · [Read the detection script](https://github.com/Dharaniteja19/Monkey-Guard/blob/main/Final_detect.py)
+I map ports to board pins, constrain the clock and review timing after routing. On the board, I use switches and LEDs to compare hardware behavior with simulation.
 
-## My workbench
+</details>
+<details>
+<summary><strong>03 &nbsp; ASIC design</strong> &nbsp; · &nbsp; Genus, Innovus, OpenLane, SKY130</summary>
 
-| Area | Tools and hardware |
-| --- | --- |
-| RTL and verification | Verilog, Icarus Verilog, GTKWave |
-| FPGA implementation | Vivado, ZedBoard, Zynq-7000 |
-| ASIC design | Cadence Genus, Innovus, OpenLane, SKY130 |
-| Embedded systems and PCB design | Raspberry Pi, ESP32, KiCad, Altium Designer |
+I use Cadence Genus for synthesis and Innovus for physical design. I also work with OpenLane and SKY130 to follow a design from RTL to GDSII and compare timing before and after routing.
 
-**Web development forks** · [Starliners team exercises](https://github.com/Dharaniteja19/Startliners-WEB-dev) · [React blog frontend](https://github.com/Dharaniteja19/Headless-CMS-Frontend)
+</details>
+<details>
+<summary><strong>04 &nbsp; Embedded systems and PCBs</strong> &nbsp; · &nbsp; Raspberry Pi, ESP32, KiCad, Altium Designer</summary>
+
+I prototype sensor and camera interfaces, then check power connections, pin assignments and component footprints when moving a circuit onto a PCB.
+
+</details>
+
+## Monkey Guard
+
+**Embedded vision** &nbsp; · &nbsp; `Raspberry Pi 4` `YOLOv5` `OpenCV`
+
+A camera monitors an area for monkeys. To filter out brief detections, the system waits for **five continuous seconds** before sounding an alarm.
+
+[View project ↗](https://github.com/Dharaniteja19/Monkey-Guard) &nbsp; · &nbsp; [Hardware diagram](https://github.com/Dharaniteja19/Monkey-Guard#system-architecture) &nbsp; · &nbsp; [Detection code](https://github.com/Dharaniteja19/Monkey-Guard/blob/main/Final_detect.py)
+
+<details>
+<summary><strong>Test the logic</strong> &nbsp; · &nbsp; What happens if the monkey leaves after 8 seconds?</summary>
+
+| Elapsed time | Camera | Alarm |
+| --- | --- | --- |
+| 0 s | First detection | Silent |
+| 5 s | Continuous detection confirmed | Starts |
+| 8 s | Monkey leaves the frame | Stops |
+
+The alarm sounds for **3 seconds** in this example. The 25-second timer sets the maximum duration. Leaving the frame ends the alert early.
+
+</details>
+
+---
+
+**Web development forks** &nbsp; · &nbsp; [Starliners team exercises](https://github.com/Dharaniteja19/Startliners-WEB-dev) &nbsp; · &nbsp; [React blog frontend](https://github.com/Dharaniteja19/Headless-CMS-Frontend)
