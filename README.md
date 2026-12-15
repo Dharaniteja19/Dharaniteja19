@@ -37,7 +37,7 @@ I prototype sensor and camera interfaces, then check power connections, pin assi
 
 **Embedded vision** &nbsp; · &nbsp; `Raspberry Pi 4` `YOLOv5` `OpenCV`
 
-A camera monitors an area for monkeys. To filter out brief detections, the system waits for **five continuous seconds** before sounding an alarm.
+A camera monitors an area for monkeys. To filter out brief detections, the default configuration waits for **five continuous seconds** before sounding an alarm.
 
 [View project ↗](https://github.com/Dharaniteja19/Monkey-Guard) &nbsp; · &nbsp; [Hardware diagram](https://github.com/Dharaniteja19/Monkey-Guard#system-architecture) &nbsp; · &nbsp; [Detection code](https://github.com/Dharaniteja19/Monkey-Guard/blob/main/Final_detect.py)
 
@@ -50,7 +50,7 @@ A camera monitors an area for monkeys. To filter out brief detections, the syste
 | 5 s | Continuous detection confirmed | Starts |
 | 8 s | Monkey leaves the frame | Stops |
 
-The alarm sounds for **3 seconds** in this example. The 25-second timer sets the maximum duration. Leaving the frame ends the alert early.
+The alarm sounds for **3 seconds** in this example. The default limit is 25 seconds. A frame without the target stops playback and resets the timer. [See the timing tests](https://github.com/Dharaniteja19/Monkey-Guard/blob/main/test_alert.py) for the reset and timeout cases.
 
 </details>
 
