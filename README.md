@@ -1,6 +1,6 @@
 <p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D274A,55:155E75,100:14B8A6&height=185&section=header&text=M.Dharani%20Teja&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="M.Dharani Teja" /></p>
 <p align="center"><strong>Digital design &nbsp; · &nbsp; FPGA implementation &nbsp; · &nbsp; Embedded systems</strong><br>Electronics &amp; Communication Engineering at IIITDM Kurnool</p>
-<p align="center"><a href="#design-flow">Design flow</a> &nbsp; / &nbsp; <a href="#monkey-guard">Featured project</a> &nbsp; / &nbsp; <a href="#github-activity">Activity</a> &nbsp; / &nbsp; <a href="https://github.com/Dharaniteja19?tab=repositories">All repositories ↗</a></p>
+<p align="center"><a href="#design-flow">Design flow</a> &nbsp; / &nbsp; <a href="#monkey-guard">Featured project</a> &nbsp; / &nbsp; <a href="https://github.com/Dharaniteja19?tab=repositories">All repositories ↗</a></p>
 
 I write Verilog, inspect waveforms and test circuits on a ZedBoard. One question I like to explore is where to put a pipeline register to shorten a critical path, and what that extra cycle costs in latency.
 
@@ -53,15 +53,6 @@ A camera monitors an area for monkeys. To filter out brief detections, the syste
 The alarm sounds for **3 seconds** in this example. The 25-second timer sets the maximum duration. Leaving the frame ends the alert early.
 
 </details>
-
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/Dharaniteja19?tab=repositories"><img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dharaniteja19&theme=github_dark" alt="GitHub stats" /></a>
-  <a href="https://github.com/Dharaniteja19#js-contribution-activity-description"><img width="58%" src="https://streak-stats.demolab.com?user=Dharaniteja19&theme=github-dark-blue&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="Contribution streak" /></a>
-</p>
-
-<p align="center"><a href="https://github.com/Dharaniteja19#js-contribution-activity-description">View contribution history on GitHub ↗</a></p>
 
 ---
 
