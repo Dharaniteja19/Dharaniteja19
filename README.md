@@ -1,6 +1,6 @@
 <p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D274A,55:155E75,100:14B8A6&height=185&section=header&text=M.Dharani%20Teja&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="M.Dharani Teja" /></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2600&pause=1700&color=0DAB9E&center=true&vCenter=true&repeat=true&width=550&height=48&lines=Digital+design+in+Verilog;FPGA+implementation+on+ZedBoard;ASIC+design+from+RTL+to+GDSII;Embedded+systems+and+PCB+design" width="550" alt="Digital design, FPGA implementation, ASIC design and embedded systems" /><br>Electronics &amp; Communication Engineering at IIITDM Kurnool</p>
-<p align="center"><a href="#design-flow">Design flow</a> &nbsp; / &nbsp; <a href="#monkey-guard">Featured project</a> &nbsp; / &nbsp; <a href="https://github.com/Dharaniteja19?tab=repositories">All repositories ↗</a></p>
+<p align="center"><a href="https://dharaniteja19.github.io/">Portfolio</a> &nbsp; / &nbsp; <a href="https://dharaniteja19.github.io/Dharani-Teja-Resume.pdf">Resume</a> &nbsp; / &nbsp; <a href="#design-flow">Design flow</a> &nbsp; / &nbsp; <a href="#qc-ldpc-decoder">Featured projects</a> &nbsp; / &nbsp; <a href="https://github.com/Dharaniteja19?tab=repositories">All repositories ↗</a></p>
 
 I write Verilog, inspect waveforms and test circuits on a ZedBoard. One question I like to explore is where to put a pipeline register to shorten a critical path, and what that extra cycle costs in latency.
 
@@ -33,9 +33,19 @@ I prototype sensor and camera interfaces, then check power connections, pin assi
 
 </details>
 
+## QC-LDPC decoder
+
+**Digital communications** &nbsp; · &nbsp; `Verilog` `ZedBoard` `Vivado`
+
+A 648-bit, rate-1/2 decoder with 14 cores running at 142.857 MHz on FPGA. I worked on the check node unit, which finds the two smallest input magnitudes for each message update.
+
+[View project ↗](https://github.com/Dharaniteja19/QC-LDPC-Zedboard) &nbsp; · &nbsp; [Case study](https://dharaniteja19.github.io/qc-ldpc.html)
+
+[Verilog testbenches](https://github.com/Dharaniteja19/QC-LDPC-Zedboard/tree/main/tb)
+
 ## Monkey Guard
 
-**Embedded vision** &nbsp; · &nbsp; `Raspberry Pi 4` `YOLOv5` `OpenCV`
+**Embedded vision** &nbsp; · &nbsp; `Raspberry Pi 4` `YOLOv8` `OpenCV`
 
 A camera monitors an area for monkeys. To filter out brief detections, the default configuration waits for **five continuous seconds** before sounding an alarm.
 
