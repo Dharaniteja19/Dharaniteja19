@@ -1,69 +1,42 @@
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D274A,55:155E75,100:14B8A6&height=185&section=header&text=M.Dharani%20Teja&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="M.Dharani Teja" /></p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2600&pause=1700&color=0DAB9E&center=true&vCenter=true&repeat=true&width=550&height=48&lines=Digital+design+in+Verilog;FPGA+implementation+on+ZedBoard;ASIC+design+from+RTL+to+GDSII;Embedded+systems+and+PCB+design" width="550" alt="Digital design, FPGA implementation, ASIC design and embedded systems" /><br>Electronics &amp; Communication Engineering at IIITDM Kurnool</p>
-<p align="center"><a href="https://dharaniteja19.github.io/">Portfolio</a> &nbsp; / &nbsp; <a href="https://dharaniteja19.github.io/Dharani-Teja-Resume.pdf">Resume</a> &nbsp; / &nbsp; <a href="#design-flow">Design flow</a> &nbsp; / &nbsp; <a href="#qc-ldpc-decoder">Featured projects</a> &nbsp; / &nbsp; <a href="https://github.com/Dharaniteja19?tab=repositories">All repositories ↗</a></p>
+# M. Dharani Teja
 
-I write Verilog, inspect waveforms and test circuits on a ZedBoard. One question I like to explore is where to put a pipeline register to shorten a critical path, and what that extra cycle costs in latency.
+I design RTL in Verilog, verify it in simulation and test it on ZedBoard. I’m looking for a **summer 2027 internship in VLSI design, FPGA implementation or RTL verification**.
 
-<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,python,raspberrypi,arduino,matlab,opencv,pytorch,linux,git,docker,vscode&perline=6" alt="C, C++, Python, Raspberry Pi, Arduino, MATLAB, OpenCV, PyTorch, Linux, Git, Docker and VS Code" width="310" /></p>
+B.Tech in Electronics and Communication Engineering at **IIITDM Kurnool** · Minor in Robotics and Automation · Class of 2028
 
-## Design flow
+[Portfolio](https://dharaniteja19.github.io/) · [Résumé (PDF)](https://dharaniteja19.github.io/Dharani-Teja-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/dharanitejamamillapally/) · [Email](mailto:dharaniteja19@gmail.com)
 
-<details>
-<summary><strong>01 &nbsp; RTL and verification</strong> &nbsp; · &nbsp; Verilog, Icarus Verilog, GTKWave</summary>
+## RTL and FPGA projects
 
-I start with a testbench and compare expected outputs with the waveform. For a pipelined design, I check which clock edge produces the first valid result and whether the data stays aligned with its valid signal.
+### [QC-LDPC decoder on ZedBoard](https://github.com/Dharaniteja19/QC-LDPC-Zedboard)
 
-</details>
-<details>
-<summary><strong>02 &nbsp; FPGA implementation</strong> &nbsp; · &nbsp; Vivado, ZedBoard, Zynq-7000</summary>
+I designed the **Min/Submin logic** for a 648-bit, rate-1/2 decoder. Each outgoing message needs the smallest magnitude excluding its own input. Tracking the two smallest values and the index of the minimum lets the check node reuse one search across all outputs.
 
-I map ports to board pins, constrain the clock and review timing after routing. On the board, I use switches and LEDs to compare hardware behavior with simulation.
+- **FPGA timing.** The 14-core design met a 7 ns clock target (142.857 MHz). Vivado reported +0.172 ns setup slack and +0.023 ns hold slack after routing.
+- **Simulation.** The pipelined check node passed 20,000 test vectors. The full decoder matched the reference model on iteration count, convergence and bit errors for all 12 simulated frames.
+- **Hardware.** Our team verified decoder outputs on ZedBoard and demonstrated the design to faculty.
+- **ASIC timing.** The separate 45 nm decoder core had +0.394 ns setup slack and −0.243 ns hold slack after routing in Innovus. The hold violation remains open.
 
-</details>
-<details>
-<summary><strong>03 &nbsp; ASIC design</strong> &nbsp; · &nbsp; Genus, Innovus, OpenLane, SKY130</summary>
+[Design and results](https://dharaniteja19.github.io/qc-ldpc.html) · [Vivado timing report](https://github.com/Dharaniteja19/QC-LDPC-Zedboard/blob/main/results/vivado/timing_impl.rpt) · [Simulation log](https://github.com/Dharaniteja19/QC-LDPC-Zedboard/blob/main/results/verification/pipeline_and_board.txt)
 
-I use Cadence Genus for synthesis and Innovus for physical design. I also work with OpenLane and SKY130 to follow a design from RTL to GDSII and compare timing before and after routing.
+### [8-bit Harvard processor](https://github.com/Dharaniteja19/Harvard-Processor)
 
-</details>
-<details>
-<summary><strong>04 &nbsp; Embedded systems and PCBs</strong> &nbsp; · &nbsp; Raspberry Pi, ESP32, KiCad, Altium Designer</summary>
+I co-developed the RTL for a processor with separate instruction and data memories and 32 registers. I fixed subtraction, widened the divider’s partial remainder to nine bits and corrected a testbench that read R12 before writeback.
 
-I prototype sensor and camera interfaces, then check power connections, pin assignments and component footprints when moving a circuit onto a PCB.
+- A 32-instruction program exercised **all 17 defined opcodes** and one reserved opcode.
+- Self-checking Icarus Verilog tests covered **65,536 operand pairs per operation** for subtraction, multiplication and unsigned division.
 
-</details>
+[Architecture and results](https://dharaniteja19.github.io/harvard-processor.html) · [Verilog testbench](https://github.com/Dharaniteja19/Harvard-Processor/blob/main/tb.v)
 
-## QC-LDPC decoder
+## Other projects
 
-**Digital communications** &nbsp; · &nbsp; `Verilog` `ZedBoard` `Vivado`
+- **[Analog PCB design](https://github.com/Dharaniteja19/Altium-PCB-Designs)** — I routed three two-layer boards in Altium Designer. The [PCB gallery](https://dharaniteja19.github.io/#boards) shows the battery monitor, adjustable supply and triangle-wave generator from three angles each.
+- **[Monkey Guard](https://github.com/Dharaniteja19/Monkey-Guard)** — A Raspberry Pi 4 triggers an alarm after five seconds of continuous detection. The current code uses YOLOv8. The [reported 67.5% mAP at IoU 0.5](https://dharaniteja19.github.io/monkey-guard.html) applies to the earlier YOLOv5 evaluation.
+- **[Eagle OS](https://github.com/Dharaniteja19/Self-replecating-web-os)** — I implemented most of this team project, a [browser desktop](https://dharaniteja19.github.io/eagle-os.html) that exports saved files and preferences in a single HTML file.
 
-A 648-bit, rate-1/2 decoder with 14 cores running at 142.857 MHz on FPGA. I worked on the check node unit, which finds the two smallest input magnitudes for each message update.
+## Tools
 
-[View project ↗](https://github.com/Dharaniteja19/QC-LDPC-Zedboard) &nbsp; · &nbsp; [Case study](https://dharaniteja19.github.io/qc-ldpc.html)
-
-[Verilog testbenches](https://github.com/Dharaniteja19/QC-LDPC-Zedboard/tree/main/tb)
-
-## Monkey Guard
-
-**Embedded vision** &nbsp; · &nbsp; `Raspberry Pi 4` `YOLOv8` `OpenCV`
-
-A camera monitors an area for monkeys. To filter out brief detections, the default configuration waits for **five continuous seconds** before sounding an alarm.
-
-[View project ↗](https://github.com/Dharaniteja19/Monkey-Guard) &nbsp; · &nbsp; [Hardware diagram](https://github.com/Dharaniteja19/Monkey-Guard#system-architecture) &nbsp; · &nbsp; [Detection code](https://github.com/Dharaniteja19/Monkey-Guard/blob/main/Final_detect.py)
-
-<details>
-<summary><strong>Test the logic</strong> &nbsp; · &nbsp; What happens if the monkey leaves after 8 seconds?</summary>
-
-| Elapsed time | Camera | Alarm |
-| --- | --- | --- |
-| 0 s | First detection | Silent |
-| 5 s | Continuous detection confirmed | Starts |
-| 8 s | Monkey leaves the frame | Stops |
-
-The alarm sounds for **3 seconds** in this example. The default limit is 25 seconds. A frame without the target stops playback and resets the timer. [See the timing tests](https://github.com/Dharaniteja19/Monkey-Guard/blob/main/test_alert.py) for the reset and timeout cases.
-
-</details>
-
----
-
-**Web development forks** &nbsp; · &nbsp; [Starliners team exercises](https://github.com/Dharaniteja19/Startliners-WEB-dev) &nbsp; · &nbsp; [React blog frontend](https://github.com/Dharaniteja19/Headless-CMS-Frontend)
+- **RTL and verification** · Verilog, Icarus Verilog, GTKWave, Cadence SimVision
+- **FPGA and ASIC** · Vivado, ZedBoard (Zynq-7000), Cadence Genus, Innovus, OpenLane, SKY130
+- **Programming and automation** · C, Python, MATLAB, Linux, Git, GitHub Actions
+- **Boards and embedded systems** · Altium Designer, KiCad, Raspberry Pi, ESP32, Arduino Uno
